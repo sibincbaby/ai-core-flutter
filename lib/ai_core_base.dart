@@ -49,6 +49,8 @@ export 'errors/ai_exception.dart';
 export 'adapters/openai_adapter.dart';
 export 'adapters/gemini_adapter.dart';
 export 'adapters/openrouter_adapter.dart';
+export 'adapters/copilot/copilot_adapter.dart';
+export 'adapters/copilot/copilot_auth_manager.dart';
 
 // Storage (abstract interface only — no Flutter dependency)
 export 'storage/storage_backend.dart';

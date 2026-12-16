@@ -1,7 +1,7 @@
 import '../core/ai_key_pool.dart';
 
 /// The type of LLM provider.
-enum AIProviderType { openAI, gemini, openRouter }
+enum AIProviderType { openAI, gemini, openRouter, copilot }
 
 /// Configuration for a single provider instance.
 class AIProviderConfig {
@@ -66,6 +66,7 @@ class AIProviderConfig {
       AIProviderType.openAI => 'https://api.openai.com',
       AIProviderType.gemini => 'https://generativelanguage.googleapis.com',
       AIProviderType.openRouter => 'https://openrouter.ai/api',
+      AIProviderType.copilot => 'https://api.individual.githubcopilot.com',
     };
   }
 }
